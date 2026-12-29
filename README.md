@@ -15,6 +15,7 @@
   <a href="https://www.linkedin.com/in/018krishna"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI0LjUiIHI9IjIuMiIvPjxyZWN0IHg9IjMiIHk9IjguNSIgd2lkdGg9IjQiIGhlaWdodD0iMTIuNSIvPjxyZWN0IHg9IjkuNSIgeT0iOC41IiB3aWR0aD0iMy44IiBoZWlnaHQ9IjEyLjUiLz48cGF0aCBkPSJNMTMuMyAxMi42YzAtMi42IDEuNy00LjQgNC4yLTQuNCAyLjYgMCA0IDEuNyA0IDQuOVYyMWgtNHYtNy4zYzAtMS4yLS42LTEuOS0xLjYtMS45LTEuMSAwLTEuOS44LTEuOSAyVjIxeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn" /></a>
   <a href="mailto:krishna.p.toshniwal@gmail.com"><img src="https://img.shields.io/badge/Email-58A6FF?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/Krishna-Toshniwal"><img src="https://img.shields.io/badge/GitHub-161B22?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://leetcode.com/u/Krishna_Toshniwal/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 </p>
 
 </div>
@@ -28,7 +29,7 @@ I'm a software engineering-focused undergraduate who enjoys turning ideas into w
 - **Education:** B.E. in Electronics and Computer, Pune Institute of Computer Technology (2023 – 2027) &nbsp;·&nbsp; **CGPA 9.49 / 10**
 - **Interests:** Web Development, Software Engineering, Backend Systems, Problem Solving
 - **Currently focused on:** Scalable backend design, media streaming pipelines, and AI-driven search
-- **Problem solving:** 500+ problems on [LeetCode](https://leetcode.com/u/Krishna_Toshniwal/) &nbsp;·&nbsp; CodeChef 2★ (max rating 1517) &nbsp;·&nbsp; 240+ on Coding Ninjas
+- **Problem solving:** Data Structures &amp; Algorithms practice on [LeetCode](https://leetcode.com/u/Krishna_Toshniwal/)
 
 ---
 
